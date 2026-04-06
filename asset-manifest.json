@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/elden_ring_calculator/static/css/main.b83b823c.css",
+    "main.js": "/elden_ring_calculator/static/js/main.e7eda38d.js",
+    "static/js/453.55782f8a.chunk.js": "/elden_ring_calculator/static/js/453.55782f8a.chunk.js",
+    "index.html": "/elden_ring_calculator/index.html",
+    "main.b83b823c.css.map": "/elden_ring_calculator/static/css/main.b83b823c.css.map",
+    "main.e7eda38d.js.map": "/elden_ring_calculator/static/js/main.e7eda38d.js.map",
+    "453.55782f8a.chunk.js.map": "/elden_ring_calculator/static/js/453.55782f8a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b83b823c.css",
+    "static/js/main.e7eda38d.js"
+  ]
+}
